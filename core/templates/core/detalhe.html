@@ -1,0 +1,10 @@
+{% extends 'core/base.html' %}
+
+{% block titulo %}Detalhe do Curso{% endblock %}
+
+{% block conteudo %}
+    <h1>Informações do Curso</h1>
+    <p><strong>Nome:</strong> {{ curso.nome }}</p>
+    <p><strong>Carga Horária:</strong> {{ curso.carga_horaria }}h</p>
+    <p><strong>Status:</strong> {% if curso.ativo %}Ativo{% else %}Inativo{% endif %}</p>
+{% endblock %}

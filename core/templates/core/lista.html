@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+
+{% block titulo %}Nossos Cursos{% endblock %}
+
+{% block conteudo %}
+    <h1>Todos os Cursos</h1>
+    <ul>
+        {% for c in cursos %}
+            <li>{{ c.nome }} - {{ c.carga_horaria }}h</li>
+        {% empty %}
+            <li>Nenhum curso cadastrado.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
